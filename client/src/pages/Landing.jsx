@@ -78,7 +78,7 @@ export default function Landing() {
   };
 
   const copyInstall = () => {
-    navigator.clipboard.writeText('npm install ssrf-shield');
+    navigator.clipboard.writeText('npm install @shashwath_45/ssrf-shield');
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -372,7 +372,7 @@ export default function Landing() {
           <code style={{
             fontFamily: "'JetBrains Mono', monospace", fontSize: '1.1rem', color: '#00f3ff', letterSpacing: '0.02em'
           }}>
-            <span style={{ color: '#64748b' }}>$</span> npm install ssrf-shield
+            <span style={{ color: '#64748b' }}>$</span> npm install @shashwath_45/ssrf-shield
           </code>
           <button onClick={copyInstall}
             style={{
@@ -392,7 +392,7 @@ export default function Landing() {
             borderRadius: '12px', fontFamily: "'JetBrains Mono', monospace", fontSize: '0.85rem',
             lineHeight: 1.7, color: '#94a3b8', maxWidth: '500px'
           }}>
-            <span style={{ color: '#6366f1' }}>const</span> <span style={{ color: '#e2e8f0' }}>SSRFShield</span> = <span style={{ color: '#06b6d4' }}>require</span>(<span style={{ color: '#4ade80' }}>'ssrf-shield'</span>);{'\n'}
+            <span style={{ color: '#6366f1' }}>const</span> <span style={{ color: '#e2e8f0' }}>SSRFShield</span> = <span style={{ color: '#06b6d4' }}>require</span>(<span style={{ color: '#4ade80' }}>'@shashwath_45/ssrf-shield'</span>);{'\n'}
             <span style={{ color: '#6366f1' }}>const</span> <span style={{ color: '#e2e8f0' }}>shield</span> = <span style={{ color: '#06b6d4' }}>new</span> <span style={{ color: '#e2e8f0' }}>SSRFShield</span>();{'\n'}
             <span style={{ color: '#6366f1' }}>const</span> <span style={{ color: '#e2e8f0' }}>result</span> = <span style={{ color: '#6366f1' }}>await</span> shield.<span style={{ color: '#06b6d4' }}>scan</span>(<span style={{ color: '#e2e8f0' }}>userUrl</span>);{'\n'}
             <span style={{ color: '#64748b' }}>// result.status → "PASS" or "BLOCKED"</span>

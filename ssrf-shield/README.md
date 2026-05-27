@@ -1,6 +1,6 @@
-# ssrf-shield
+# @shashwath_45/ssrf-shield
 
-[![npm version](https://img.shields.io/npm/v/ssrf-shield.svg)](https://www.npmjs.com/package/ssrf-shield)
+[![npm version](https://img.shields.io/npm/v/@shashwath_45/ssrf-shield.svg)](https://www.npmjs.com/package/@shashwath_45/ssrf-shield)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org)
 
@@ -11,13 +11,13 @@
 ## Installation
 
 ```bash
-npm install ssrf-shield
+npm install @shashwath_45/ssrf-shield
 ```
 
 ## Quick Start
 
 ```js
-const SSRFShield = require('ssrf-shield');
+const SSRFShield = require('@shashwath_45/ssrf-shield');
 
 const shield = new SSRFShield();
 const result = await shield.scan('http://169.254.169.254/latest/meta-data/');

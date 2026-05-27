@@ -30,7 +30,7 @@
 
 **SSRF Shield** is a comprehensive platform that:
 
-1. **Defends** — A publishable npm package (`ssrf-shield`) implementing a 13-layer validation pipeline that catches SSRF attacks including DNS rebinding, IPv6 tunneling bypasses, and cloud metadata access
+1. **Defends** — A publishable npm package (`@shashwath_45/ssrf-shield`) implementing a 13-layer validation pipeline that catches SSRF attacks including DNS rebinding, IPv6 tunneling bypasses, and cloud metadata access
 2. **Simulates** — A full-stack web application that lets you run real attack scenarios (vulnerable vs. protected) against fake internal services, complete with DNS rebinding simulation
 3. **Analyzes** — AI-powered multi-agent risk analysis (via Groq LLM) and a from-scratch ML classifier (logistic regression with gradient descent) for URL threat scoring
 4. **Monitors** — SOC-style live dashboard with real-time event telemetry, webhook alerting, and scan history analytics
@@ -104,9 +104,9 @@ Persistent scan history stored in SQLite (via sql.js WASM — zero native depend
 │  ├── eventStore   Centralized event bus (12 event types)    │
 │  └── pipeline     SSRFShield integration + custom DNS       │
 └──────────────────────┬──────────────────────────────────────┘
-                       │  require('ssrf-shield')
+                        │  require('@shashwath_45/ssrf-shield')
 ┌──────────────────────▼──────────────────────────────────────┐
-│               ssrf-shield  (npm package)                     │
+│        @shashwath_45/ssrf-shield  (npm package)             │
 │                                                             │
 │  13-Layer Async Defense Pipeline                            │
 │  ├── Audit & Alert          (observe + log)                 │
@@ -139,8 +139,8 @@ Persistent scan history stored in SQLite (via sql.js WASM — zero native depend
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/ssrf-shield.git
-cd ssrf-shield
+git clone https://github.com/Shashwath800/ssrf.git
+cd ssrf
 ```
 
 ### 2. Start the Server
@@ -185,11 +185,11 @@ node train.js
 The core defense engine is published as a standalone npm package with **zero runtime dependencies**.
 
 ```bash
-npm install ssrf-shield
+npm install @shashwath_45/ssrf-shield
 ```
 
 ```javascript
-const SSRFShield = require('ssrf-shield');
+const SSRFShield = require('@shashwath_45/ssrf-shield');
 
 const shield = new SSRFShield();
 
@@ -312,7 +312,7 @@ Built without any ML libraries — pure JavaScript implementation of:
 | **Backend** | Node.js 18+, Express.js, sql.js (WASM SQLite) |
 | **AI/LLM** | Groq Cloud API (Llama 3.1 8B Instant) |
 | **ML** | Pure JS logistic regression (no external libraries) |
-| **Defense Engine** | `ssrf-shield` — zero-dependency npm package |
+| **Defense Engine** | `@shashwath_45/ssrf-shield` — zero-dependency npm package |
 | **Testing** | Jest (100+ test cases) |
 | **Fonts** | Orbitron, JetBrains Mono, Rajdhani (Google Fonts) |
 

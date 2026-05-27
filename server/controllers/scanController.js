@@ -5,7 +5,7 @@
  * Records every scan in the SQLite database for history & analytics.
  */
 
-const SSRFShield = require('ssrf-shield');
+const SSRFShield = require('@shashwath_45/ssrf-shield');
 const dnsStore = require('../engine/dnsStore');
 const { dispatchAlert } = require('../routes/webhook');
 const { emitEvent } = require('../engine/eventStore');

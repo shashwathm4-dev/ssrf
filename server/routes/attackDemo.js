@@ -12,7 +12,7 @@
 
 const express = require("express");
 const router = express.Router();
-const SSRFShield = require("ssrf-shield");
+const SSRFShield = require("@shashwath_45/ssrf-shield");
 const dnsStore = require("../engine/dnsStore");
 const { emitEvent } = require("../engine/eventStore");
 
