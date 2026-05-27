@@ -4,9 +4,9 @@
   "description": "Full-stack SSRF defense simulation platform",
   "private": true,
   "scripts": {
-    "install-shield": "npm install --prefix ssrf-shield",
-    "install-server": "npm install --prefix server",
-    "install-client": "npm install --prefix client",
+    "install-shield": "npm install --include=dev --prefix ssrf-shield",
+    "install-server": "npm install --include=dev --prefix server",
+    "install-client": "npm install --include=dev --prefix client",
     "install-deps": "npm run install-shield && npm run install-server && npm run install-client",
     "build": "npm run build --prefix client",
     "start": "node server/index.js",
