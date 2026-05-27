@@ -3,7 +3,7 @@ services:
     name: ssrf-defense-platform
     env: node
     plan: free
-    buildCommand: npm install && npm run build
+    buildCommand: npm run install-deps && npm run build
     startCommand: npm start
     envVars:
       - key: NODE_ENV
