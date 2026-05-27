@@ -5,6 +5,8 @@
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org)
 
 > A battle-tested, 13-layer SSRF defense engine for Node.js. Detects and blocks Server-Side Request Forgery attacks including DNS rebinding, IPv6 bypass techniques, cloud metadata access, and private IP targeting.
+> 
+> 🌐 **[Try the Live Interactive Simulator Playground](https://ssrf-defense-platform.onrender.com/)**
 
 ---
 

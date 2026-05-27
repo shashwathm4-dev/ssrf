@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="#-live-demo">Live Demo</a> •
+  <a href="https://ssrf-defense-platform.onrender.com/" target="_blank">🌐 Live Demo</a> •
   <a href="#-features">Features</a> •
   <a href="#%EF%B8%8F-architecture">Architecture</a> •
   <a href="#-quick-start">Quick Start</a> •
@@ -21,6 +21,13 @@
   <a href="#-the-13-layer-defense-pipeline">Defense Pipeline</a> •
   <a href="#-tech-stack">Tech Stack</a>
 </p>
+
+---
+
+## 🌐 Live Demo
+
+The platform is fully deployed and available to test online:
+👉 **[SSRF Defense & Simulation Platform (Live on Render)](https://ssrf-defense-platform.onrender.com/)**
 
 ---
 

@@ -8,10 +8,11 @@
     "dev": "node --watch index.js"
   },
   "dependencies": {
+    "@shashwath_45/ssrf-shield": "file:../ssrf-shield",
     "cors": "^2.8.5",
     "dotenv": "^17.4.2",
     "express": "^4.21.0",
     "sql.js": "^1.14.1",
-    "@shashwath_45/ssrf-shield": "file:../ssrf-shield"
+    "ssrf-shield-platform": "file:.."
   }
 }
